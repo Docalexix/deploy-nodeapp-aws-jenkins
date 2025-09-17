@@ -1,0 +1,23 @@
+{
+  "name": "deploy-nodeapp-aws-jenkins",
+  "version": "1.0.0",
+  "description": "Integrating Jenkins with AWS Elastic Container Registry (ECR) enables the automation of Docker image builds and pushes to a secure, managed container registry. This process is a common component of a CI/CD pipeline for containerized applications.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Docalexix/deploy-nodeapp-aws-jenkins.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Docalexix/deploy-nodeapp-aws-jenkins/issues"
+  },
+  "homepage": "https://github.com/Docalexix/deploy-nodeapp-aws-jenkins#readme",
+  "dependencies": {
+    "express.js": "^1.0.0"
+  }
+}
